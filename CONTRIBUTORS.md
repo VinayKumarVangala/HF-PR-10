@@ -909,6 +909,11 @@ to explore life. Also, Python and Django Developer
 - Bio: Student
 - Github: [Gui An Lee](https://github.com/piroton)
 
+#### Name: [Vinay Kumar Vangala](https://github.com/VinayKumarVangala)
+- Place: Telangana, India
+- Bio: Student
+- Github: [Vinay Kumar Vangala](https://github.com/VinayKumarVangala)
+
 #### Name: [Gustavo Pacheco Ziaugra](https://github.com/GustavoZiaugra)
 - Place: São Paulo, Brazil.
 - Bio: Technology Guy / Student
